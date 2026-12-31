@@ -96,13 +96,13 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "SpiritOfTheFourth:build:production"
+              "buildTarget": "SpiritOfTheFourth:build:production"
             },
             "development": {
-              "browserTarget": "SpiritOfTheFourth:build:development"
+              "buildTarget": "SpiritOfTheFourth:build:development"
             },
             "local": {
-              "browserTarget": "SpiritOfTheFourth:build:local"
+              "buildTarget": "SpiritOfTheFourth:build:local"
             }
           },
           "defaultConfiguration": "development"
@@ -110,7 +110,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "SpiritOfTheFourth:build"
+            "buildTarget": "SpiritOfTheFourth:build"
           }
         },
         "test": {
@@ -140,5 +140,31 @@
   },
   "cli": {
     "analytics": false
+  },
+  "schematics": {
+    "@schematics/angular:component": {
+      "type": "component"
+    },
+    "@schematics/angular:directive": {
+      "type": "directive"
+    },
+    "@schematics/angular:service": {
+      "type": "service"
+    },
+    "@schematics/angular:guard": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:interceptor": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:module": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:pipe": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:resolver": {
+      "typeSeparator": "."
+    }
   }
 }

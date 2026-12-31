@@ -3,9 +3,10 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { CmsService } from 'src/app/services/cms.service';
 
 @Component({
-  selector: 'app-admin-password-reset',
-  templateUrl: './admin-password-reset.component.html',
-  styleUrls: ['./admin-password-reset.component.css']
+    selector: 'app-admin-password-reset',
+    templateUrl: './admin-password-reset.component.html',
+    styleUrls: ['./admin-password-reset.component.css'],
+    standalone: false
 })
 export class AdminPasswordResetComponent {
   email = '';

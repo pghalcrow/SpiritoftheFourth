@@ -19,7 +19,7 @@ import { FreedomClubComponent } from './pages/freedom-club/freedom-club.componen
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { OnlyNumbersDirective } from './directives/only-numbers.directive';
 import { EmailService } from './services/email.service';
-import { HttpClientModule } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { DigitsOnlyDirective } from './directives/digits-only.directive';
 import { FileDropDirective } from './directives/file-drop.directive';
 import { FileItemComponent } from './components/file-item/file-item.component';
@@ -35,47 +35,40 @@ import { AdminPasswordResetComponent } from './pages/admin-password-reset/admin-
 import { DragDropModule } from '@angular/cdk/drag-drop';
 
 
-@NgModule({
-  declarations: [
-    HomeComponent,
-    VisitorInformationComponent,
-    AboutComponent,
-    SponsorsComponent,
-    VendorsComponent,
-    VolunteersComponent,
-    MediaComponent,
-    RootComponent,
-    NavigationComponent,
-    FooterComponent,
-    SponsorsPlugComponent,
-    CommunityParadeComponent,
-    WheelsOfFreedomComponent,
-    FreedomClubComponent,
-    OnlyNumbersDirective,
-    DigitsOnlyDirective,
-    FileDropDirective,
-    FileItemComponent,
-    PrivacyPolicyComponent,
-    EveningEntertainmentComponent,
-    ParadeComponent,
-    MaxWordCountDirective,
-    UpcomingEventsComponent,
-    OrderComponent,
-    SignInComponent,
-    AdminPasswordResetComponent,
-    AdminComponent,
-  ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    FontAwesomeModule,
-    FontAwesomeModule,
-    ReactiveFormsModule,
-    HttpClientModule,
-    FormsModule,
-    DragDropModule,
-  ],
-  providers: [],
-  bootstrap: [RootComponent]
-})
+@NgModule({ declarations: [
+        HomeComponent,
+        VisitorInformationComponent,
+        AboutComponent,
+        SponsorsComponent,
+        VendorsComponent,
+        VolunteersComponent,
+        MediaComponent,
+        RootComponent,
+        NavigationComponent,
+        FooterComponent,
+        SponsorsPlugComponent,
+        CommunityParadeComponent,
+        WheelsOfFreedomComponent,
+        FreedomClubComponent,
+        OnlyNumbersDirective,
+        DigitsOnlyDirective,
+        FileDropDirective,
+        FileItemComponent,
+        PrivacyPolicyComponent,
+        EveningEntertainmentComponent,
+        ParadeComponent,
+        MaxWordCountDirective,
+        UpcomingEventsComponent,
+        OrderComponent,
+        SignInComponent,
+        AdminPasswordResetComponent,
+        AdminComponent,
+    ],
+    bootstrap: [RootComponent], imports: [BrowserModule,
+        AppRoutingModule,
+        FontAwesomeModule,
+        FontAwesomeModule,
+        ReactiveFormsModule,
+        FormsModule,
+        DragDropModule], providers: [provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule { }

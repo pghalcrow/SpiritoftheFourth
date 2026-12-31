@@ -2,9 +2,10 @@ import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { faFileAlt, faTrashAlt } from '@fortawesome/free-regular-svg-icons'
 
 @Component({
-  selector: 'app-file-item',
-  templateUrl: './file-item.component.html',
-  styleUrls: ['./file-item.component.css']
+    selector: 'app-file-item',
+    templateUrl: './file-item.component.html',
+    styleUrls: ['./file-item.component.css'],
+    standalone: false
 })
 export class FileItemComponent implements OnInit{
 

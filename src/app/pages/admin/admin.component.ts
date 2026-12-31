@@ -55,9 +55,10 @@ interface SubmissionExportSheet {
 type SubmissionExportCell = string | number | boolean | Date | null;
 
 @Component({
-  selector: 'app-admin',
-  templateUrl: './admin.component.html',
-  styleUrls: ['./admin.component.css']
+    selector: 'app-admin',
+    templateUrl: './admin.component.html',
+    styleUrls: ['./admin.component.css'],
+    standalone: false
 })
 export class AdminComponent implements OnInit {
   events: CmsEvent[] = [];

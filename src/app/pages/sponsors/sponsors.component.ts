@@ -9,9 +9,10 @@ import { environment } from 'src/environments/environment';
 
 
 @Component({
-  selector: 'app-sponsors',
-  templateUrl: './sponsors.component.html',
-  styleUrls: ['./sponsors.component.css']
+    selector: 'app-sponsors',
+    templateUrl: './sponsors.component.html',
+    styleUrls: ['./sponsors.component.css'],
+    standalone: false
 })
 
 

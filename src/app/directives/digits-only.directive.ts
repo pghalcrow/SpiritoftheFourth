@@ -3,12 +3,13 @@ import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 
 
 @Directive({
-  selector: '[appDigitsOnly]',
-  providers: [{
-      provide: NG_VALUE_ACCESSOR,
-      useExisting: forwardRef(() => DigitsOnlyDirective),
-      multi: true
-  }]
+    selector: '[appDigitsOnly]',
+    providers: [{
+            provide: NG_VALUE_ACCESSOR,
+            useExisting: forwardRef(() => DigitsOnlyDirective),
+            multi: true
+        }],
+    standalone: false
 })
 export class DigitsOnlyDirective {
 
@@ -22,7 +23,7 @@ export class DigitsOnlyDirective {
     ) {
     }
 
-    @HostListener('input', ['$event.target.value'])
+    @HostListener('input', ['$any($event.target).value'])
     onInputChange(value: string) {
         const filteredValue: string = filterValue(value);
         this.updateTextInput(filteredValue, this.value !== filteredValue);

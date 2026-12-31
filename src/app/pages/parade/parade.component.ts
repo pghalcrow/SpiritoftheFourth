@@ -6,9 +6,10 @@ import { States } from 'src/app/utilities/states';
 import { environment } from 'src/environments/environment';
 
 @Component({
-  selector: 'app-parade',
-  templateUrl: './parade.component.html',
-  styleUrls: ['./parade.component.css']
+    selector: 'app-parade',
+    templateUrl: './parade.component.html',
+    styleUrls: ['./parade.component.css'],
+    standalone: false
 })
 export class ParadeComponent {
   paradeEntryForm: FormGroup;

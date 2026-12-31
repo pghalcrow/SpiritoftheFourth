@@ -7,9 +7,10 @@ import { environment } from 'src/environments/environment';
 declare var Stripe: any;
 
 @Component({
-  selector: 'app-freedom-club',
-  templateUrl: './freedom-club.component.html',
-  styleUrls: ['./freedom-club.component.css']
+    selector: 'app-freedom-club',
+    templateUrl: './freedom-club.component.html',
+    styleUrls: ['./freedom-club.component.css'],
+    standalone: false
 })
 export class FreedomClubComponent implements OnInit {
   readonly presetAmounts = [25, 50, 100, 150, 200, 300, 500];

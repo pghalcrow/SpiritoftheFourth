@@ -16,9 +16,10 @@ type PricingMode = 'free' | 'fixed' | 'perParticipant';
 declare var Stripe: any;
 
 @Component({
-  selector: 'app-upcoming-events',
-  templateUrl: './upcoming-events.component.html',
-  styleUrls: ['./upcoming-events.component.css']
+    selector: 'app-upcoming-events',
+    templateUrl: './upcoming-events.component.html',
+    styleUrls: ['./upcoming-events.component.css'],
+    standalone: false
 })
 export class UpcomingEventsComponent implements OnInit, AfterViewInit{
   // applyForm!: FormGroup;

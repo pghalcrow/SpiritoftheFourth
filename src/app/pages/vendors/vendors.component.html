@@ -21,12 +21,12 @@
       </div>
     </div>
     <!-- <div class="col-12 col-lg-6 col-xl-4 mt-3 mt-lg-3 mt-xl-0">
-      <div class="event-container hover-cursor shadow" data-bs-toggle="modal" data-bs-target="#artistModal">
-        <img src="assets/fair_5.jpg" class="event-image" data-aos="fade-up" />
-        <div class="event-banner shadow">Artist Sign Up</div>
-      </div>
-    </div> -->
-  </div>
+    <div class="event-container hover-cursor shadow" data-bs-toggle="modal" data-bs-target="#artistModal">
+      <img src="assets/fair_5.jpg" class="event-image" data-aos="fade-up" />
+      <div class="event-banner shadow">Artist Sign Up</div>
+    </div>
+  </div> -->
+</div>
 </div>
 
 <div class="modal fade" id="vendorRulesModal" tabindex="-1" aria-labelledby="vendorRulesModalLabel" aria-hidden="true">
@@ -141,7 +141,7 @@
           <br />
           David Jacobson
           <br />
-          <a href="emailto:daj@ehrenfeldinsurance.com">daj@ehrenfeldinsurance.com</a>
+          <a href="emailto:daj@ehrenfeldinsurance.com">daj&#64;ehrenfeldinsurance.com</a>
           <br />
           <a href="tel:6193982036">619-398-2036</a>
           <br />
@@ -174,7 +174,7 @@
   tabindex="-1"
   aria-labelledby="vendorApplicationModalLabel"
   aria-hidden="true"
->
+  >
   <div class="modal-dialog modal-lg modal-dialog-scrollable">
     <div class="modal-content">
       <div class="modal-header">
@@ -203,7 +203,7 @@
           [formGroup]="vendorApplicationForm"
           class="mt-4 mb-4"
           (ngSubmit)="onSubmit(vendorApplicationForm, 'vendor')"
-        >
+          >
           <div class="container">
             <div class="row">
               <div class="col-12 col-lg-5">
@@ -216,7 +216,7 @@
                     id="vendorStatusNew"
                     value="New Vendor"
                     formControlName="vendorStatus"
-                  />
+                    />
                   <label class="form-check-label" for="vendorStatusNew">New Vendor</label>
                 </div>
 
@@ -228,7 +228,7 @@
                     id="vendorStatusReturning"
                     value="Returning Vendor"
                     formControlName="vendorStatus"
-                  />
+                    />
                   <label class="form-check-label" for="vendorStatusReturning">Returning Vendor</label>
                 </div>
                 <hr />
@@ -241,7 +241,7 @@
                     id="vendorTypeNonProfit"
                     value="Non-Profit"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeNonProfit">Non-Profit - No Fee</label>
                 </div>
                 <div class="form-check">
@@ -252,7 +252,7 @@
                     id="vendorTypeInfo"
                     value="Information Only"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeNonInfo">Information Only - $50</label>
                 </div>
                 <div class="form-check">
@@ -263,7 +263,7 @@
                     id="vendorTypeNonFoodSales"
                     value="Non-Food Sales"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeNonFoodSales">Non-Food Sales - $65</label>
                 </div>
                 <div>Food Sales and Trucks</div>
@@ -275,7 +275,7 @@
                     id="vendorTypeFoodSalesDay"
                     value="Food Sales - Day Only"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeFoodSalesDay">Day Only - $110</label>
                 </div>
                 <div class="form-check">
@@ -286,7 +286,7 @@
                     id="vendorTypeFoodSalesEvening"
                     value="Food Sales - Evening Only"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeFoodSalesEvening">Evening Only - $275</label>
                 </div>
                 <div class="form-check">
@@ -297,7 +297,7 @@
                     id="vendorTypeFoodSalesDayEvening"
                     value="Food Sales - Day and Evening"
                     formControlName="vendorType"
-                  />
+                    />
                   <label class="form-check-label" for="vendorTypeFoodSalesDayEvening">
                     Day and Evening event - $175
                   </label>
@@ -316,7 +316,7 @@
                   A Temporary Food Facility (TDD) permit is required for anyone that sells or provides food or beverages
                   at a temporary event. Please provide a copy of your permit with this application. Further information
                   available at:
-                  <a href="mailto:FHDTempEvents@sdcounty.ca.gov">FHDTempEvents@sdcounty.ca.gov</a>
+                  <a href="mailto:FHDTempEvents@sdcounty.ca.gov">FHDTempEvents&#64;sdcounty.ca.gov</a>
                 </div>
               </div>
               <div class="col-12">
@@ -331,7 +331,7 @@
                         vendorApplicationForm.get('companyName')!.touched)
                     "
                     placeholder="Company"
-                  />
+                    />
                   <label for="companyName">Company*</label>
                 </div>
               </div>
@@ -347,7 +347,7 @@
                         vendorApplicationForm.get('contactName')!.touched)
                     "
                     placeholder="Contact Full Name"
-                  />
+                    />
                   <label for="contactName">Contact Full Name*</label>
                 </div>
               </div>
@@ -363,7 +363,7 @@
                       (vendorApplicationForm.get('email')!.dirty || vendorApplicationForm.get('email')!.touched)
                     "
                     placeholder="Email"
-                  />
+                    />
                   <label for="emailInput">Email*</label>
                 </div>
               </div>
@@ -382,7 +382,7 @@
                       (vendorApplicationForm.get('phone')!.dirty || vendorApplicationForm.get('phone')!.touched)
                     "
                     placeholder="Phone"
-                  />
+                    />
                   <label for="phoneInput">Phone Number*</label>
                 </div>
               </div>
@@ -398,7 +398,7 @@
                     "
                     formControlName="streetAddress"
                     placeholder="Street"
-                  />
+                    />
 
                   <label for="streetAddressInput">Street Address*</label>
                 </div>
@@ -415,7 +415,7 @@
                       (vendorApplicationForm.get('city')!.dirty || vendorApplicationForm.get('city')!.touched)
                     "
                     placeholder="City"
-                  />
+                    />
                   <label for="cityInput">City*</label>
                 </div>
               </div>
@@ -430,8 +430,10 @@
                       vendorApplicationForm.get('state')!.invalid &&
                       (vendorApplicationForm.get('state')!.dirty || vendorApplicationForm.get('state')!.touched)
                     "
-                  >
-                    <option *ngFor="let state of states" [value]="state">{{ state }}</option>
+                    >
+                    @for (state of states; track state) {
+                      <option [value]="state">{{ state }}</option>
+                    }
                   </select>
                   <label for="stateInput">State*</label>
                 </div>
@@ -452,7 +454,7 @@
                       (vendorApplicationForm.get('zipcode')!.dirty || vendorApplicationForm.get('zipcode')!.touched)
                     "
                     placeholder="Zipcode"
-                  />
+                    />
                   <label for="zipcodeInput">Zipcode*</label>
                 </div>
               </div>
@@ -468,7 +470,7 @@
                     "
                     formControlName="website"
                     placeholder="Website"
-                  />
+                    />
 
                   <label for="websiteInput">Website*</label>
                 </div>
@@ -519,144 +521,151 @@
                     id="fileDropRef"
                     multiple
                     (change)="fileBrowserHandler($event)"
-                  />
+                    />
                   <h3 class="mt-2">Drag and drop to upload files*</h3>
                   <h3 class="mt-1">or</h3>
                   <label for="fileDropRef">Browse for files</label>
                 </div>
                 <!-- <small class="text-danger"
-                                        *ngIf="(files.length <= 0 && hasTouchedFileDrop)">
-                                         Files are required
-                                    </small> -->
-                <small class="text-danger" *ngIf="files.length > 0 && hasTouchedFileDrop && showFileErrorMessage">
+                *ngIf="(files.length <= 0 && hasTouchedFileDrop)">
+                Files are required
+              </small> -->
+              @if (files.length > 0 && hasTouchedFileDrop && showFileErrorMessage) {
+                <small class="text-danger">
                   Only submit png, jpg, xlsx, docx, or pdf files
                 </small>
+              }
 
-                <div class="file-list mt-2">
+              <div class="file-list mt-2">
+                @for (file of files; track file; let i = $index) {
                   <app-file-item
-                    *ngFor="let file of files; let i = index"
                     [file]="file"
                     [index]="i"
                     (onRemoveFile)="deleteFile($event)"
                   ></app-file-item>
-                </div>
-                <h3 class="dar-blue-color">Checklist</h3>
-                <ul>
-                  <li>Insurance</li>
-                  <li>Payment</li>
-                  <li>Application</li>
-                  <li>Seller's Permit</li>
-                  <li>Temporary Food Facility Permit</li>
-                  <li>Proof of 501(c)(3)</li>
-                </ul>
+                }
               </div>
-              <div class="col-12">
-                <div class="form-floating mb-3">
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="checkbox"
-                      value="Yes"
-                      formControlName="agreeCheckbox"
-                      id="agreeCheckbox"
+              <h3 class="dar-blue-color">Checklist</h3>
+              <ul>
+                <li>Insurance</li>
+                <li>Payment</li>
+                <li>Application</li>
+                <li>Seller's Permit</li>
+                <li>Temporary Food Facility Permit</li>
+                <li>Proof of 501(c)(3)</li>
+              </ul>
+            </div>
+            <div class="col-12">
+              <div class="form-floating mb-3">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="Yes"
+                    formControlName="agreeCheckbox"
+                    id="agreeCheckbox"
                     />
-                    <label
-                      class="form-check-label"
-                      for="agreeCheckbox"
+                  <label
+                    class="form-check-label"
+                    for="agreeCheckbox"
                       [class.alert-input]="
                         vendorApplicationForm.get('agreeCheckbox')!.invalid &&
                         (vendorApplicationForm.get('agreeCheckbox')!.dirty ||
                           vendorApplicationForm.get('agreeCheckbox')!.touched)
                       "
                     >
-                      I have read through the Rules and Regulations as well as all vendor requirements. I agree to
-                      follow them.
-                    </label>
-                  </div>
+                    I have read through the Rules and Regulations as well as all vendor requirements. I agree to
+                    follow them.
+                  </label>
                 </div>
               </div>
-              <div class="col-12">
-                <div class="form-floating mb-3">
-                  <input
-                    class="form-control"
-                    id="signatureNameInput"
-                    formControlName="signatureName"
+            </div>
+            <div class="col-12">
+              <div class="form-floating mb-3">
+                <input
+                  class="form-control"
+                  id="signatureNameInput"
+                  formControlName="signatureName"
                     [class.alert-input]="
                       vendorApplicationForm.get('signatureName')!.invalid &&
                       (vendorApplicationForm.get('signatureName')!.dirty ||
                         vendorApplicationForm.get('signatureName')!.touched)
                     "
-                    placeholder="Contact Name"
+                  placeholder="Contact Name"
                   />
-                  <label for="signatureName">Typed name in agreement with the statement above.*</label>
-                </div>
+                <label for="signatureName">Typed name in agreement with the statement above.*</label>
+              </div>
 
+              @if (
+                vendorApplicationForm.get('signatureName')!.invalid &&
+                (vendorApplicationForm.get('signatureName')!.dirty ||
+                vendorApplicationForm.get('signatureName')!.touched)
+                ) {
                 <div
-                  *ngIf="
-                    vendorApplicationForm.get('signatureName')!.invalid &&
-                    (vendorApplicationForm.get('signatureName')!.dirty ||
-                      vendorApplicationForm.get('signatureName')!.touched)
-                  "
                   class="input-alert"
-                >
+                  >
                   Name must match contact name above.
                 </div>
-              </div>
+              }
             </div>
-          </div>
-          <div class="text-center">
-            <div class="dark-blue-color mb-2">
-              <b>Total: {{ currentFee | currency: "USD" : "symbol" : "1.2-2" }}</b>
-            </div>
-
-            <ng-container *ngIf="currentFee > 0; else freeSubmit">
-              <div class="payment-row">
-                <button type="button" [disabled]="isLoading || stripeIsLoading" class="payment-btn card-btn" (click)="onVendorStripeClick()">
-                  <span *ngIf="stripeIsLoading" class="spinner-border spinner-border-sm" role="status"></span>
-                  <i *ngIf="!stripeIsLoading" class="fa-regular fa-credit-card"></i>
-                  {{ stripeIsLoading ? 'Starting card payment...' : 'Pay by Credit Card' }}
-                </button>
-                <button type="submit" [disabled]="isLoading" class="payment-btn paypal-btn" (click)="paymentMethod = 'paypal'">
-                  <div [hidden]="isLoading == false || paymentMethod !== 'paypal'" class="spinner-border spinner-border-sm" role="status">
-                    <span class="visually-hidden">Loading...</span>
-                  </div>
-                  <i class="fa-brands fa-paypal"></i> PayPal
-                </button>
-              </div>
-              <div class="card-security-note mt-2 mb-0">
-                <i class="fa-solid fa-lock card-security-note-icon" aria-hidden="true"></i>
-                <p>
-                  <strong>Payments made by credit card are processed securely by Stripe.</strong>
-                  The card payment form is rendered and managed by Stripe - your card number, expiration, and CVC are sent directly from your browser to Stripe and never touch Spirit of the Fourth servers. We do not receive, store, or have access to your card details.
-                </p>
-              </div>
-            </ng-container>
-
-            <ng-template #freeSubmit>
-              <button type="submit" [disabled]="isLoading" class="link-div">
-                <div [hidden]="isLoading == false" class="spinner-border spinner-border-sm" role="status">
-                  <span class="visually-hidden">Loading...</span>
-                </div>
-                Submit Application
-              </button>
-            </ng-template>
-
-            <div [hidden]="showSuccess == false" class="success-message">Your message has been sent!</div>
-            <div [hidden]="showError == false" class="error-message">An error has occured. Please try again later.</div>
-          </div>
-        </form>
-
-        <!-- STRIPE EMBEDDED CHECKOUT -->
-        <div [hidden]="!showStripeCheckout" class="p-3" #stripeCheckoutSection>
-          <div id="stripe-checkout-vendor"></div>
-          <div class="text-center mt-3 mb-2">
-            <button type="button" class="btn btn-outline-secondary" (click)="destroyStripeCheckout()">← Back to form</button>
           </div>
         </div>
+        <div class="text-center">
+          <div class="dark-blue-color mb-2">
+            <b>Total: {{ currentFee | currency: "USD" : "symbol" : "1.2-2" }}</b>
+          </div>
 
+          @if (currentFee > 0) {
+            <div class="payment-row">
+              <button type="button" [disabled]="isLoading || stripeIsLoading" class="payment-btn card-btn" (click)="onVendorStripeClick()">
+                @if (stripeIsLoading) {
+                  <span class="spinner-border spinner-border-sm" role="status"></span>
+                }
+                @if (!stripeIsLoading) {
+                  <i class="fa-regular fa-credit-card"></i>
+                }
+                {{ stripeIsLoading ? 'Starting card payment...' : 'Pay by Credit Card' }}
+              </button>
+              <button type="submit" [disabled]="isLoading" class="payment-btn paypal-btn" (click)="paymentMethod = 'paypal'">
+                <div [hidden]="isLoading == false || paymentMethod !== 'paypal'" class="spinner-border spinner-border-sm" role="status">
+                  <span class="visually-hidden">Loading...</span>
+                </div>
+                <i class="fa-brands fa-paypal"></i> PayPal
+              </button>
+            </div>
+            <div class="card-security-note mt-2 mb-0">
+              <i class="fa-solid fa-lock card-security-note-icon" aria-hidden="true"></i>
+              <p>
+                <strong>Payments made by credit card are processed securely by Stripe.</strong>
+                The card payment form is rendered and managed by Stripe - your card number, expiration, and CVC are sent directly from your browser to Stripe and never touch Spirit of the Fourth servers. We do not receive, store, or have access to your card details.
+              </p>
+            </div>
+          } @else {
+            <button type="submit" [disabled]="isLoading" class="link-div">
+              <div [hidden]="isLoading == false" class="spinner-border spinner-border-sm" role="status">
+                <span class="visually-hidden">Loading...</span>
+              </div>
+              Submit Application
+            </button>
+          }
+
+
+          <div [hidden]="showSuccess == false" class="success-message">Your message has been sent!</div>
+          <div [hidden]="showError == false" class="error-message">An error has occured. Please try again later.</div>
+        </div>
+      </form>
+
+      <!-- STRIPE EMBEDDED CHECKOUT -->
+      <div [hidden]="!showStripeCheckout" class="p-3" #stripeCheckoutSection>
+        <div id="stripe-checkout-vendor"></div>
+        <div class="text-center mt-3 mb-2">
+          <button type="button" class="btn btn-outline-secondary" (click)="destroyStripeCheckout()">← Back to form</button>
+        </div>
       </div>
+
     </div>
   </div>
+</div>
 </div>
 
 <div class="modal fade" id="artistModal" tabindex="-1" aria-labelledby="artistModalLabel" aria-hidden="true">
@@ -682,7 +691,7 @@
                       (artistForm.get('contactName')!.dirty || artistForm.get('contactName')!.touched)
                     "
                     placeholder="Contact Name"
-                  />
+                    />
                   <label for="contactName">Contact Name*</label>
                 </div>
               </div>
@@ -697,7 +706,7 @@
                       (artistForm.get('organizationName')!.dirty || artistForm.get('organizationName')!.touched)
                     "
                     placeholder="Contact Name"
-                  />
+                    />
                   <label for="organizationName">Organization Name (if applicable)</label>
                 </div>
               </div>
@@ -713,7 +722,7 @@
                       (artistForm.get('email')!.dirty || artistForm.get('email')!.touched)
                     "
                     placeholder="Email"
-                  />
+                    />
                   <label for="emailInput">Email*</label>
                 </div>
               </div>
@@ -732,7 +741,7 @@
                       (artistForm.get('phone')!.dirty || artistForm.get('phone')!.touched)
                     "
                     placeholder="Phone"
-                  />
+                    />
                   <label for="phoneInput">Phone Number*</label>
                 </div>
               </div>

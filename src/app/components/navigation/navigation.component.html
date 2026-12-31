@@ -8,7 +8,7 @@
       aria-controls="offCanvasMenu"
       aria-expanded="false"
       aria-label="Toggle navigation"
-    >
+      >
       <span class="navbar-toggler-icon"></span>
     </button>
   </nav>
@@ -17,7 +17,9 @@
       <button type="button" class="btn-close ms-auto" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body d-flex">
-      <img *ngIf="router != '/'" data-aos="fade-in" src="assets/logo_250.png" class="nav-logo-moblie" />
+      @if (router != '/') {
+        <img data-aos="fade-in" src="assets/logo_250.png" class="nav-logo-moblie" />
+      }
       <!-- src="assets/SOTF_logo.png" -->
       <div class="link-contaner-mobile">
         <a
@@ -27,7 +29,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Home
         </a>
         <a
@@ -37,7 +39,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Visitor Information
           <br />
           & Registration
@@ -49,7 +51,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Sponsors
         </a>
         <a
@@ -59,7 +61,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Vendors
         </a>
         <a
@@ -69,7 +71,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Volunteers
         </a>
         <a
@@ -79,7 +81,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Media
         </a>
         <a
@@ -89,7 +91,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Upcoming Events
         </a>
         <a
@@ -99,7 +101,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           About
         </a>
         <!-- <div class="text-center" id="paypal-donate-button-container-2"></div> -->
@@ -111,7 +113,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Donate
         </a>
         <div class="social-links-container text-center mt-3">
@@ -129,7 +131,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offCanvasNavMenu"
           [routerLinkActiveOptions]="{ exact: true }"
-        >
+          >
           Privacy Policy
         </a>
       </div>
@@ -138,7 +140,9 @@
 </div>
 <div class="on-mobile navbar-padding"></div>
 <div class="not-on-mobile navbar-container d-flex">
-  <img *ngIf="router != '/'" data-aos="fade-in" src="assets/logo_250.png" class="nav-logo" />
+  @if (router != '/') {
+    <img data-aos="fade-in" src="assets/logo_250.png" class="nav-logo" />
+  }
   <!-- src="assets/SOTF_logo.png" -->
   <div class="offcanvas-body link-contaner">
     <a class="nav-item nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
@@ -149,7 +153,7 @@
       routerLink="/visitor-information"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: false }"
-    >
+      >
       Visitor Information
       <br />
       & Registration
@@ -159,7 +163,7 @@
       routerLink="/sponsors"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Sponsors
     </a>
     <a
@@ -167,7 +171,7 @@
       routerLink="/vendors"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Vendors
     </a>
     <a
@@ -175,7 +179,7 @@
       routerLink="/volunteers"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Volunteers
     </a>
     <a
@@ -183,7 +187,7 @@
       routerLink="/media"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Media
     </a>
     <a
@@ -193,7 +197,7 @@
       data-bs-toggle="offcanvas"
       data-bs-target="#offCanvasNavMenu"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Upcoming Events
     </a>
     <a
@@ -201,7 +205,7 @@
       routerLink="/about"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       About
     </a>
 
@@ -211,7 +215,7 @@
       [queryParams]="{ donate: 'true' }"
       routerLinkActive="active"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Donate
     </a>
 
@@ -230,7 +234,7 @@
       routerLinkActive="active"
       data-bs-toggle="offcanvas"
       [routerLinkActiveOptions]="{ exact: true }"
-    >
+      >
       Privacy Policy
     </a>
   </div>

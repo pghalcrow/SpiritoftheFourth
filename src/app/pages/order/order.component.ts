@@ -4,9 +4,10 @@ import { OrderService } from 'src/app/services/order.service';
 import { environment } from 'src/environments/environment';
 
 @Component({
-  selector: 'app-order',
-  templateUrl: './order.component.html',
-  styleUrls: ['./order.component.css']
+    selector: 'app-order',
+    templateUrl: './order.component.html',
+    styleUrls: ['./order.component.css'],
+    standalone: false
 })
 export class OrderComponent implements OnInit {
 

@@ -12,9 +12,10 @@ import * as moment from 'moment';
 
 
 @Component({
-  selector: 'app-vendors',
-  templateUrl: './vendors.component.html',
-  styleUrls: ['./vendors.component.css']
+    selector: 'app-vendors',
+    templateUrl: './vendors.component.html',
+    styleUrls: ['./vendors.component.css'],
+    standalone: false
 })
 export class VendorsComponent {
 

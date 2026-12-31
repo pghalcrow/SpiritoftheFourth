@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { Sponsor } from 'src/app/models/sponsor';
 
 @Component({
-  selector: 'app-sponsors-plug',
-  templateUrl: './sponsors-plug.component.html',
-  styleUrls: ['./sponsors-plug.component.css']
+    selector: 'app-sponsors-plug',
+    templateUrl: './sponsors-plug.component.html',
+    styleUrls: ['./sponsors-plug.component.css'],
+    standalone: false
 })
 export class SponsorsPlugComponent {
 

@@ -14,21 +14,21 @@
         partnerships, there would be no events.
       </p>
       <!-- <div class="link-div mt-4 shadow mb-5" data-bs-toggle="modal" data-bs-target="#sponsorshipModal">
-                    Become a Sponsor
-                </div> -->
-      <a href="/assets/Sponsorship_FORM.pdf" target="_blank">
-        <div class="link-div mt-4 shadow mb-5">Download PDF</div>
-      </a>
+      Become a Sponsor
+    </div> -->
+    <a href="/assets/Sponsorship_FORM.pdf" target="_blank">
+      <div class="link-div mt-4 shadow mb-5">Download PDF</div>
+    </a>
 
-      <p class="mt-3">
-        Are you an individual looking to join our Freedom Club? Learn more about how you can support the Spirit of the
-        Fourth and receive VIP perks.
-      </p>
-      <a class="link-btn" routerLink="/freedom-club">
-        <div class="link-div mt-4 shadow mb-5">Learn More</div>
-      </a>
-    </div>
+    <p class="mt-3">
+      Are you an individual looking to join our Freedom Club? Learn more about how you can support the Spirit of the
+      Fourth and receive VIP perks.
+    </p>
+    <a class="link-btn" routerLink="/freedom-club">
+      <div class="link-div mt-4 shadow mb-5">Learn More</div>
+    </a>
   </div>
+</div>
 </div>
 
 <div class="modal fade" id="sponsorshipModal" tabindex="-1" aria-labelledby="sponsorshipModalLabel" aria-hidden="true">
@@ -56,7 +56,7 @@
                       (sponsorForm.get('contactName')!.dirty || sponsorForm.get('contactName')!.touched)
                     "
                     placeholder="Contact Name"
-                  />
+                    />
                   <label for="contactNameInput">Contact Name*</label>
                 </div>
               </div>
@@ -71,7 +71,7 @@
                       (sponsorForm.get('contactTitle')!.dirty || sponsorForm.get('contactTitle')!.touched)
                     "
                     placeholder="Title"
-                  />
+                    />
                   <label for="contactTitleInput">Title*</label>
                 </div>
               </div>
@@ -86,7 +86,7 @@
                       (sponsorForm.get('companyName')!.dirty || sponsorForm.get('companyName')!.touched)
                     "
                     placeholder="Company Name"
-                  />
+                    />
                   <label for="emailInput">Company Name*</label>
                 </div>
               </div>
@@ -102,7 +102,7 @@
                       (sponsorForm.get('email')!.dirty || sponsorForm.get('email')!.touched)
                     "
                     placeholder="Email"
-                  />
+                    />
                   <label for="emailInput">Email*</label>
                 </div>
               </div>
@@ -118,7 +118,7 @@
                       (sponsorForm.get('website')!.dirty || sponsorForm.get('website')!.touched)
                     "
                     placeholder="Website"
-                  />
+                    />
                   <label for="websiteInput">Website URL*</label>
                 </div>
               </div>
@@ -137,7 +137,7 @@
                       (sponsorForm.get('phone')!.dirty || sponsorForm.get('phone')!.touched)
                     "
                     placeholder="Phone"
-                  />
+                    />
                   <label for="phoneInput">Phone Number*</label>
                 </div>
               </div>
@@ -152,7 +152,7 @@
                     "
                     formControlName="streetAddress"
                     placeholder="Street"
-                  />
+                    />
 
                   <label for="streetAddressInput">Street Address*</label>
                 </div>
@@ -169,7 +169,7 @@
                       (sponsorForm.get('city')!.dirty || sponsorForm.get('city')!.touched)
                     "
                     placeholder="City"
-                  />
+                    />
                   <label for="cityInput">City*</label>
                 </div>
               </div>
@@ -184,8 +184,10 @@
                       sponsorForm.get('state')!.invalid &&
                       (sponsorForm.get('state')!.dirty || sponsorForm.get('state')!.touched)
                     "
-                  >
-                    <option *ngFor="let state of states" [value]="state">{{ state }}</option>
+                    >
+                    @for (state of states; track state) {
+                      <option [value]="state">{{ state }}</option>
+                    }
                   </select>
                   <label for="stateInput">State*</label>
                 </div>
@@ -206,7 +208,7 @@
                       (sponsorForm.get('zipcode')!.dirty || sponsorForm.get('zipcode')!.touched)
                     "
                     placeholder="Zipcode"
-                  />
+                    />
                   <label for="zipcodeInput">Zipcode*</label>
                 </div>
               </div>
@@ -220,7 +222,7 @@
                     id="sponsorshipLevelSpiritOfTheFourth"
                     value="sotf"
                     formControlName="sponsorshipLevel"
-                  />
+                    />
                   <label class="form-check-label" for="sponsorshipLevelSpiritOfTheFourth">
                     <b>“Spirit of the Fourth Event Sponsor” $10,000:</b>
                     Includes the following:
@@ -247,7 +249,7 @@
                     id="sponsorshipLevelStars"
                     value="stars"
                     formControlName="sponsorshipLevel"
-                  />
+                    />
                   <label class="form-check-label" for="sponsorshipLevelStars">
                     <b>“Stars Sponsor” $5,000:</b>
                     Includes the following:
@@ -269,7 +271,7 @@
                     id="sponsorshipLevelStripes"
                     value="stripes"
                     formControlName="sponsorshipLevel"
-                  />
+                    />
                   <label class="form-check-label" for="sponsorshipLevelStripes">
                     <b>“Stripes Sponsor” $3,000:</b>
                     Includes the following:
@@ -291,7 +293,7 @@
                     id="sponsorshipLevelLiberty"
                     value="liberty"
                     formControlName="sponsorshipLevel"
-                  />
+                    />
                   <label class="form-check-label" for="sponsorshipLevelLiberty">
                     <b>“Liberty Sponsor” $2,000:</b>
                     Includes the following:
@@ -313,7 +315,7 @@
                     id="sponsorshipLevelPatriotic"
                     value="patriotic"
                     formControlName="sponsorshipLevel"
-                  />
+                    />
                   <label class="form-check-label" for="sponsorshipLevelPatriotic">
                     <b>“Patriotic Sponsor” $1,000:</b>
                     Includes the following:

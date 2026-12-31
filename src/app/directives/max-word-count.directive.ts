@@ -1,7 +1,8 @@
 import { Directive, Input, ElementRef, HostListener } from '@angular/core';
 
 @Directive({
-  selector: '[appMaxWordCount]'
+    selector: '[appMaxWordCount]',
+    standalone: false
 })
 export class MaxWordCountDirective {
 

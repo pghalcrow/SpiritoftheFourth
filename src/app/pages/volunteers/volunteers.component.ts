@@ -7,9 +7,10 @@ import { States } from 'src/app/utilities/states';
 import { environment } from 'src/environments/environment';
 
 @Component({
-  selector: 'app-volunteers',
-  templateUrl: './volunteers.component.html',
-  styleUrls: ['./volunteers.component.css']
+    selector: 'app-volunteers',
+    templateUrl: './volunteers.component.html',
+    styleUrls: ['./volunteers.component.css'],
+    standalone: false
 })
 export class VolunteersComponent {
 

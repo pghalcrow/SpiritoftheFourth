@@ -15,9 +15,10 @@ declare var bootstrap: any;
 declare var Stripe: any;
 
 @Component({
-  selector: 'app-wheels-of-freedom',
-  templateUrl: './wheels-of-freedom.component.html',
-  styleUrls: ['./wheels-of-freedom.component.css']
+    selector: 'app-wheels-of-freedom',
+    templateUrl: './wheels-of-freedom.component.html',
+    styleUrls: ['./wheels-of-freedom.component.css'],
+    standalone: false
 })
 export class WheelsOfFreedomComponent {
 
